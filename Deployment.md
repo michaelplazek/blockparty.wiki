@@ -17,6 +17,7 @@ Then build to output `bundle.js` and `sw.js` to the `/dist` directory
 npm run build
 ```
 After building, copy `index.html` into `/dist` - this will serve as our entry point.
+Copy `favicon.ico` in `/dist` as well.
 
 ## Deploy to S3
 ### Preconfiguration
