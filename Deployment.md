@@ -9,6 +9,8 @@ Make sure all your environment variables are set
 * `BLOCKTAP_TOKEN`
 * `PUBLIC_PUSH_KEY`
 * `MONERO_ADDRESS`
+* `BASE_URL`
+* `BLOCKTAP_URL`
 
 Then build to output `bundle.js` and `sw.js` to the `/dist` directory
 ```
